@@ -1,0 +1,25 @@
+CHAPITRE 1. FORMULE DE SHANNON-NYQUIST ET ÉCHANTILLONNAGE
+
+Tout d'abord, on a que lim_{a -> -oo} s(a) = 0. En effet, soit a > 0, on a :
+s(a) = s(0) + int_0^a s'(t) dt,
+et puisque s' in L^1, la limite existe et est finie. Cette limite est alors 0 puis que s est intégrable. Ensuite, on a
+int_a^{+oo} e^{-2i pi nu t} s'(t) dt = lim_{b -> +oo} int_a^b e^{-2i pi nu t} s'(t) dt.
+Une simple intégration par partie donne
+int_a^{+oo} e^{-2i pi nu t} s'(t) dt = [e^{-2i pi nu t} s(t)]_a^{+oo} + int_a^{+oo} (2i pi nu) e^{-2i pi nu t} s(t) dt.
+Il suffit alors de faire tendre a vers +oo pour obtenir le résultat.
+
+Exercice 1.9 :
+Montrer que la transformée de Fourier d'une gaussienne est une gaussienne :
+F(f : t -> e^{-pi t^2}) = (nu -> sqrt(pi) / |b| e^{-pi (nu/b)^2}).
+On pourra partir de l'équation différentielle que satisfait f, et d'en faire la transformée de Fourier. On rappellera que
+int_R e^{-pi t^2} dt = sqrt(pi) / |b|.
+
+Exercice 1.10 :
+Résoudre par transformée de Fourier l'équation de la chaleur suivante
+d(theta)/dt = k d^2(theta)/dx^2,
+où
+— pour tout x in R et t in R, theta(x, t) est la température au temps t au point x d'une barre unidimensionnelle de conductance kappa in R ;
+— à t = 0, on a pour tout x in R, theta(x, 0) = f(x) avec f in L^1(R) et f in L^1(R).
+On supposera l'application partielle t -> theta(x, t) suffisamment régulière et ...
+
+17   Version du 2 avril 2025, 11 h 21 CEST

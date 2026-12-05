@@ -1,0 +1,18 @@
+RE 1. FORM ULE DE SHANNON-NYQUIST ET
+"ILLONNAGE ;
+ÉRIES DE FOURIER DES SIGNAUX.ZÏLOC . -
+gnal périodique n’est ni stable (Z!(R)), m'd_ Énergle finie (Z (R))_-_ _
+ype de signal, nous'allons considérer leurs séries de Fourier, ÇBHCS-_Œ. 1.
+ître vueè°coräme des‘transformées de Fourier pgrt10uhères :ils agit
+Je transformées de Fourier de fonétions pér_10d1ques. Dans la suite,
+gne l’espace des signaux localem_ent stable, è.e. : 1 _
+. ; ; , ’ .' ' ! ; ‘
+Lin &-{s; VA compact C R, 1,-s € Li}. cN
+P . " , Ç |‘ ‘ \ t z" L
+‘Définitions, coefficients de Fourier 1
+\ rappelle le cadre f0nètionnel considéré. L « 10
+n Signal £ T—per1°q—\q“e est di ) s(£). ; - Ç ;
+IL de plus Zocaleme”t stable &; ". ; .
+Et dans le cas des fonctj . dseLte ;
+éfinie sur un ensemble diî::îr«‘s Périodiou. - * + En
+E

@@ -1,0 +1,48 @@
+‘I_J_;' .
+cu fe —…0emeeee-
+1‘,- … Décercoinar
+2 .. OE de éuabié - 1=0 ux colonnes
+… -— - A , À B latiocs « LEIRES pru
+E e e ds en t Pap . ue
++ 47 es Ss duales ruivantes d's Froprire, .
+'l .‘J—-’Jm*””"k‘whﬂmdl“M‘ se «
+,},. ° ka,w«muﬂ[ﬂ/ﬂ……w…ded«qæhçæ
+É 1. Le dterminent deux lignes égales, le déterminant est nul
+_ ; .
+: : 1P L Si vne matrise :w: dlles deux lignes, le déterminant change “"7\ £ Avec
+2 flab - - » Silon éhange Mmmphæu'œh‘wwrla…'ﬂe&a]k‘
+e d Su dans vn délerm A lignes, alors le détermine,,
+n iff e es d'unc combinaison Binésire des autres lignes, \ ce è
+…> ‘ Théorèn
+z change pas ;
+“l - … à d'une matrice cst non nud si et sculement si les vectoy, Dévek
+"l & lignes sont indépendonts, cu (d'une manière @…_mlmlc) 7 4 déterny
+' é nant est nul si el sculement si l'une des lignes est une ombiraise .
+; « lincaire des autres hgnes. : Dével
+Q . .
++ 23 Calcul des déterminants
+; _ ; Exempl
+\( & Nz_m svons déjà calcuker le déterminant par le développement selon #
+Àf cb premitre ligne. Compte tenu du lait que si l'on échange entre elles des ligne .
+| îMwminu—l st le même au signe près, et compte tenu aussi de la règle ;
+.. wd|l:ïä.»«:äuqlæm}u}g que le rôle de [a première ligne peut être tam Dévelops
+changemes e p es lignes ou des colonnes, quitte à tenir compte de [a| =
+; —— ’ ;
+& Définition et Ex ; | Dévl
+b kire °‘Î‘P‘° 2.1. On appelle cofacteur de l'élément us le scx -. |a|=
+° "_ « “I ; . ,
+. ; us(<1
+A ce ms t ( ) ùt(A.,) 5 Le cal
+U 1 É Pprimant la sT"* tigne c£ la 577 colonne Lrès long
+K‘ P””'”‘"‘<-KA… 2 0.3 .. ‘as une ligne
+; A « -2 :€u=+" -2|: - “ termes ;
+é —'2 -2 s-3 /* =1 afT10u" E caleulso
+‘ ; 5 3 "—16 e , ». que leur:
+{- en ; ê La m
+-— "emarque 2,2, 4 Le rigne (_ _l) DE PE la matric
+d EU = cs es - - -
+'L nn \\—"an:la "‘/î'"lwn:_œjaagurul
+L .. … tsrieo u, 1 —— —
+é — tinéaie, Î'Ï“"‘"“k:…_ \ ; —2
+\ : ‘——m es — T Algsdre L
+Q . - , """-l "'_‘_"=—n—m—-‘ ;

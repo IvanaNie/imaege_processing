@@ -1,0 +1,40 @@
+TABLE DES MATIÈRES
+=m 3.6 Trois Application
+3.61 Calcul de In puissance d’une m Ÿ
+3.62 Résolution d'un système de su
+28 3.63 Système différentiel linéaire à c l
+3.7 Trigonalisation
+3.8 Exercices
+2 4 Formes bilinéaires et formes quadratiques 54
+4.1 Formes bilinéaires
+> 4.14 Matrice d’unc forme bilinéaire }
+» 4.1.2 Changement de base
+A 4.13 Rang et noyau d’une forme bilinéaire
+3 42 Formes quadratiques 7
+5 421 Rédüction des formes quadratiques
+43 Exercices ‘
+. 12 II Probabilité 63
+e 153 5 Introduction au caleul des probabilités 64
+es 5.1 Axiomes du calcul des probabilités [
+15 5.1.1 Notion d’événement R 64
+cs 5.1.2 Opérations sur les événements. Axiomes de str
+P , de l'ensemble des événements c
+.. Î 5.1.3  Loi de probabilité sur un espace probabilisable 67
+5 3 F p
+s° - 5.2 Probabilités conditionnelles. Indépendance 69
+. 2 5:2.1 Probabilités conditionnelles 69
+Ë 28 522 Indépendance de deux événements 2 5
+E Es 5.3 Variables aléatoires . . - E ;
+. ; 5:3.1 Variables aléatoires discrètes 73
+. . ” 5.3.2 Variables aléatoires continues )
+c ; 54 Exercices É4 P> s1
+e 35 6 Lois de probabilité discrêtes et distributions continues usuelles 55
+A 6.1  Lois de probabilités discrètes d’usage courant S |
+37 6.1.1 Loi de Bernoulli de paramètre p s5
+.. : 6.12 Loi binomiale B(n; p) ; ;
+B. 8 6.1.3 Loi de Poisson P(A) . “ 86
+. . = 6.14 Loi discrète uniforme a3-—
+Algèbre linéaire, Probabilité & St atistiques EZ Par De KOXOMO rc v:0OFS PRN
+—
+L ripovr
+s10 |

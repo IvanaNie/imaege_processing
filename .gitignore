@@ -1,0 +1,16 @@
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels et notebooks
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Fichiers temporaires / système Windows
+*.tmp
+*.log
+Thumbs.db
+desktop.ini

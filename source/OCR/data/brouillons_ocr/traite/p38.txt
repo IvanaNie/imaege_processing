@@ -1,0 +1,40 @@
+L ‘
+],, ‘|. “ * - … ; . .V. . _._4 |' ; _' . « ; Ç ‘ _ L :. . . -‘ ;
+4 $10 - . ; ; ‘ ; … - ;
+T ÉCHANTILLONNAGÈ ; PANNON-N7 QUISTET 11 — .
+etes Échaﬁtillonna ; distributi ; ë ‘ '
+; e À . _ -
+…ÊËEË‘“ÆQËE}!{_@Q&Æ……ÆM #
+Lorsqu’on utilise le à ‘di tione r -— '
+; - l’écha‘ntillonnag e d’un SêÊË' ËîËÇIÏIËtÊIËut10nÊ tgmpéyéçS (voir [2, 13}), alors » -
+1- D_z‘racl_ 2 14 L ] n U_lult{pher ge Slgnêl par un peione de 2 ;
+… ; ; A ; ‘ .. , … . . .
+»  DÉFINITION 1.7 — (Dicteit es ; ; ‘ ‘ p
+C t ds peut êtec vu(£;ätr1blltllon de D1.rac). La distribution de Dirac, no- . 10 E3
+P 1T par : 56e vue mme a_f_orme linéaire continue de norme 1 définie * © ,r"
+L- LI 5 Ë__\ï‘ao'_A 2W) —R °. ; 1- 4"‘;
+ms se À vs - P > (, 6) L é . - ' -— f
+._‘-‘ _ 775> -où D(B) est 1’ensemblddèÎfÏnŸ:ti&is %‘*"à‘Èîﬁ)èÏ(c‘_ô…pa&f"_.-—'—'°Î— cTT S TT = ':‘Êë
+ue « Par abtgs de langage, cette distribution est souvent expliquée comme étant . ÏÎ4
+D - , Une « fonction » qui vaut zéro partout, sauf en O où sa valeur infinie correspond . . D S ‘.ﬁ
+à une « mâsse » de 1. . . S : - — ; ; . -pab
+L À partir de cette distribution, on peut définir un outil important de traite* “ - es ,/“"":
+D ment.du signal … - 1- D S e ' . &1
+mt DériniTioN 1.8 Z- (Peigne de Dirac) “Le peigne de Difac II est défini …. . 1- ‘-.‘_;.;—t
+' par - PR - »“’{ê
+- . det [ ‘ ' NAXS
+10 L , 2 Ç 5 âr . R e 3 ,ä:{;}
+- où pour a € R, ô,est la masse de Dirac translatée en a, Le: : ‘ ; ._4...'$,,‘\_
+>. … - D(R) — R ' - ‘ t€“Ë(
+' ' 8 (9,, $) & $(a) ‘ 534
+; .- ; - Ç5 — a, . - "D’{Ai“'
+, ; ; e
+a ; ” Dirac, l tillonnage d’un signal s de fréquence R <et»
+" TLL — Grâce au peigne de Dirac, l’échan nnage . Dirac. z
+m /T, noté sp, est alors simplement sa mult1pllgatmn avec le peigne d_°‘ ks ; —\: =
+; : n=—0. ; : : Lc “
+; ; ; ; -) comme « fonction ». e *
+. avec l’abus de notation d,(-) com vision de l’échantillonnage qui cor ; (
+. Cette formalisation donne une bonne le graph du signal, voir figure 1.4. ; .
+. — -  respond au fait de prendre des points sur !e g sv ‘ ;
+_ D 81 ; Verstordu 2 avril = ; .

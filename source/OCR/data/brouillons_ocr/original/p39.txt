@@ -1,0 +1,31 @@
+Déterminants à
+—
+>
+d'Avec cette notation, la formule de la définition 21 s’écrit :
+det(A) = aurc11 + a12C12 + . + GinCim-
+éorème 2.4. On a les formules suivantes :
+léveloppement du déterminant suivant la J* ligne :
+f det(A) = a,xc;, + ajncjn + … + QjnCjn
+évelopp du déterminant suivant la j"* colonne : ;
+, det(A) = a1;c1; + a2jC2; + - - + AnjCnj-
+b
+ple 2.7. Soit
+; 123
+w u1250 V
+1—12
+ppons |A] suivant la 3”“ ligne. On a :
+B _|-—2 3 13 vei EME
+1‘1 ol'(‘1)|20”2 q #
+eloppons |A| swvivant la 3”* colonne. On a :
+25 1 —2 - _9+10=1
++3l1 _1|+2l2 1 À
+n G difficultés, mais il peut être
+leul d’un déterminant ne présente pas de ; ;
+; g ;:æma qui apparaît dans le développement de det(A) suivant
+me ou une colonne comporte n! termes (pourn=5 œla don_uc 120
+M .. - 10 plus de 8 millions…). Cependant, pour simplifier les _t
+3 uﬁlise Je théorème 2.1, la remarque 2.1 les corollaires 2.1, 2.2 ainsi |
+Ü ir corollaire 2.3)- n |
+‘ ñ nî“ a1ÎpEa‘:xor‘rle calcul des déterminants cousiste à échelonner - N |
+3 enm:&m:: triangulaire en respectant les règles évoquées ci-dessus, Ü
+! F e sulis‘h“‘"ﬂ par De KOKOMO Fc PHOOFS/PMIME

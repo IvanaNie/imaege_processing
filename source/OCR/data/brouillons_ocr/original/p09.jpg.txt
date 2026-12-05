@@ -1,0 +1,32 @@
+—S A A EO SEN L e ,,L{,“-v sA
+d À
+p €4— Un es L ‘ÎJÎ‘Ë";”’ J
+N A 0 E D E
+=1 e e Échantillonnage, distribution de Dirac et illustration #*
+7x { l’échantillonnage d’un signal s revient à multiplier ce signal par un peigne dé
+ds e ME S E Dérinimion 1.7 — (Distribution de Dirac)  La distribution de Dirac, no
+ée d peut être vue comme la forme linéaire continue de norme 1 définie
+,, 2M — R ;
+G vF -
+05 0R sq cv e S
+> m , Par abus de langage, cette distributior uvent expliquée comme étant
+ns * \ mne « fo aui vaut zéro partout. sauf en O où sa valeur ir prrespoi
+. d
+q ; * 0057 l És .
+. Dérinirion 1.8 — (Peigne de Dirac) Le peigne de Dirac IIl
+Ês ;
+%—% R la masse de Dirac tra écenc
+(R R
+er l nna d
+[
+; SS se
+& ‘
+‘ bc f ‘
+.:ÿ,.‘ 0
+F
+LS ;
+| » E
+% %
+el ,
+È
+p 1 \

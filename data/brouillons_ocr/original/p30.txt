@@ -1,0 +1,40 @@
+J Réduction des cn
+e que l'endomorphisit@ (— Ad) n'est pas injoctif, ce qui vn d S
+L équivaut à : SiA=M(y),
+- det(s - Aide) =0. ependant que le
+(@} choisie, car !
+Aussi, si {E4} est une Dilhe e Æ et M oisie.
+3 Définition 3.2. /
+& _ - ‘appélé spectre de ,
+p d 2 3 - - ag e scc P - dans une base donr,
+# Notons que à -
+; E ‘car P;(0) = det(j
+24 La condition (3.1 Que À soit valeur propre s’écrit : Remarque 3.2. L
+e X. aùi PEN L raison suivante. Co
+an—À .. F
+= & ; |S0.
+- —s ÉN E N 3
+; R (On a : PA(A) = | *
+- Cette équation e Équation caractéristique de f et le poi, % ‘
+_ en —A Qin St donc on cons:
+; ; , 3 propres : à ct —i. S
+PE ; 1 ; est appelé polynôme caractéristi elle n’a pas de vale
+É Cni - —A
+de f et noté Py( s ainsi démontré :
+= P ition 3 Î Jependant, si le c
+; E 08 ind(B), où Æ est un espace vectoriel de din S °
+J“ de f sont les racines du polynôme Î ;
+Ë )= Qﬁ(j—ädg). 3.4 Recherche
+Ë 3
+S P/0) est « 278
+e Ls ; ? en À appelé polynôme caractéristiqu Mne fois les valeu:
+ù ; > 7 Ï en résolvant dans le
+E Fque 4 x A qs dans la base car ‘
+œ.
+- Ts ü Exemple 3.2. Rec
+1: =4h sme qui, dans la
+" ;
+\ qs K
+\ ,,|_ =2)(A-3
+k « linéaire, Probat
+Bi/voi

@@ -1,0 +1,67 @@
+‘ \;: , ; $ \ .-_*'-.::«'T" st ’l)‘- |—IA;'_\‘f?c“--‘_ 1S
+P CHAP y }:."*.\ ue Ç{.Î'l\'J»‘},Ê‘{;Ë‘ RN A 3‘.—.»«"\‘)' ‘
+cec T 4= ÊCIIÆRE1' FORMULE ; S T EVRMZ es 222 &Î.";"'r P3 Pl E -
+“ , ; ME E e n en3 = .… ."."- ; 12F 207 % ,
+11" Tout d'abord -NYQUIST ET p Ï_"o'r":‘».'-'::-"u'II—J“ÂÇ'Ë"'ÏÎ.';vË";‘(“\}"'ÀÜ'ŸY'“.‘“';"L—)"‘ ; l"L'—r‘:‘l‘\'."L._
+; - » ON À que Îim m gemres .‘.-,<_—_,:)€'—p_\ E r P t 9
+. lo]-0 S(a) = 0, E — ‘f\Ÿ.7Îp,,;.ï«f.g F 4 X6 277514 F-- 2 TRF 11
+Ds ' . En offet, soit a > 0, on à -"=}%ä_,-Z-Cr,‘*‘è“3:—‘«îŸ'ﬁ,;‘.“-‘f—.‘r “"—.“"ËÜ’- DIS -”.8"'
+PSGIGCGS E » n R 4 bs rpe :.'QÀ)\ P b X sé qB . . _en
+R à R sa)=s0)+ [* st A ’-'(ï-«£'r{;“:äîjÏ'-ï€'ﬁ.‘ï DN SS P P SE
+se ; otpuisque s” EL',lelimite ex CO ; à VD S J"-‘-Ï?'?“ï”'"£"""“f péédeT Ls
+. S lnt68”“ﬁe.E > à limite existe et @ ﬁnl ; 2L 0% 7‘?‘{}_’ g‘?;“)_….t(.”'Ç “"' ‘_.\Ç'(},g}‘::,_ _."_‘,_\-"‘ p .
+; ; \ nsuite, on à st fnio. Cotte limi : n S ‘*\“Ÿ*‘Ÿ SEN E ; — 44 8
+22e ; : te est alore D puts que s cet Ls 1S ! & {" 1“"ë.>‘ ;{.?ÀT{“gÎÎ&;‘-"’.‘:3 .:_.'—'..'”.—;"Ÿ:‘
+T j rs ()a; — +a ; - PIU \ aafe .-Æ::Ë; ";S)Ÿ.!I)À'Ÿ,ç‘;“r'?«' é —
+. '._ “ - R —llîm 5 °—2\,… ;z : ° e ‘ |«_. ‘f::'-' l‘âä“'}f‘-'«ä"." ':o_.__:_;_ _:"\.. p
+TT Une simple intégration 105 se .° « — 70 ASE As ETE R CR
+- 14 L par partie donne ; . e ',_£:—:(‘:,'Ë,_;')_&£.‘:.7-;_..:!{,‘__Q.)_ ".fv.‘__ A ,
+; aen ? ; ; [ e—Mavtyr . HR .’à%$_%1“_::.f__—,;_!__«._.1_ \.'.;_.f_':.:._';. / "_;".‘—'\, A
+… 5 TTe » . — s (t)dt'.—_[e—2\xycs…]ﬂ +e . Pee .\y!, :'ÏŸÎ',"‘”.‘.‘:t/‘/-“ÎK“‘).: L C TE "-':"$ 2E ;
+w. . ! —H (2\1‘W)e‘“'“" Hà , PE dR ’4’!ÂÂ‘ r'j.“.". PS AGE 14 e “ (s
+es 5 Il suffit alors de faire tendre à v 5 “ou , ' ‘: ‘$:q Ïï;'—&: {f\'q u LS A 0. ,‘,,Jl ‘ /‘ S E
+Tms 4 ers +0 pour obtenir le résultat. » És ...‘ ‘? - '\‘VÎ";.—Ï'.";‘;.V‘_ £:j F ô "i‘\.Â*ÏÏ n ÏÇ/,‘ ,S
+S K-.'_ - ‘ E RP ENI A OR SE cepméeur s2S ; À {:‘\k_ [3,}_ (J).a.!,l';.._ fr: 4‘, (‘>.' :'""f \ ',_ 'Ï
+0N414 Montrer que le transformée d Fourier & ‘ >. ; ‘i"ŒÏ"' ’Ô"TfiÎ"œ{‘-'/ R A E
+R en sicune : e de Fourier d’une gaussienne est une gaus- , D {£Î‘*‘J<ËVÇ }Z,2.Ë)ﬁfﬁ Cn fe RS ‘:‘ ä CO A
+st E e, e ; ; ; . ; ; ; tc e C IOS R OE D e e
+ME b - “ 9(f st e"ôz‘ﬂ) = <y — ﬁ{"â"’ ; . \ îÏ.‘"!‘f‘:)f *, = ,‘_’:v]Ï.fäfâ_,&f Q‘"'.,’:Ï'r‘.:,?r.{ = ;‘_ _Ï , r;£
+: 1P . . ‘ ..:“:__,.. 14 A TB e SPN
+; r « : A œ . ; "s“X:—t‘,"' o. es « 1'_oﬂ‘.. T e $rh
+. rr “ - On pourr& partir de 1Îéqu_ahon différentielle que satistait f, et d’eri faire la. - Ï‘:.« .__1 % Vest l, ,"" .Î"\'Î-<' n â ‘-".‘—t
+Lrveui 4- transformée de Fourier- On rappellera que ! ; , -_\_:{Jg;)—; . «‘_'$ mÏ, E _.57 pebs
+PL ; : A es RR - u 1* e — ce
+2iect e > Ss C1 OE , ; e
+- a10 ; . ; ( r1_-.l-\.‘«ê 4 f « ... ‘ * CG |
+"! 5004 ; R {bl , d A XS A R u- Vs
+‘ ,._'I P ; ; ue h' e ‘__1—_‘/J.(__. ‘ 4 es “
+Ec ce ; ' “E a CEIN ce ‘.'.'\'r#:"o° Ay-e
+; 4 .. 7 . OR PS 8* 4*
+PRRETE - . feca t D7 p SN S ;*
+* . ‘ ‘ A ‘ cE t4 .. x. ..
+LaneS P RN r Résoudre par transformée de Fourier j'équation de \e chaleur suivente ” Fou Îls‘\-?’."i "' HESOICS ; :ï
+'.--". —. - " . ° - l\' ; .' B »> l"" R ..‘|'-.
+R ES .. € d , aê 320 ; ‘ - t"£ KA ,(,",’.—'_.' '(;-).“ LR .£,4
+\'.-r.- E ‘ ; . 'a‘t:‘ôzx‘ ’ se 1 ELES TT SE îl-. ;Ï -_"—\Ê
+se - où - . temps à au A 4 4- R*
+sn $ É18 ° æt\atem éf&tuïe$u . R S ! r
+e > ; ‘ - pourtouÿxeﬁetten’ Û(1,t) q deâ)nductanœxéﬁ»î . PS ,:—"“,.-" . "\"b,,"-'_-1
+J E A poîntxd’unebarre unidimensionne e vecfEL‘Œ) et ; \ E B p 0D IRCS ORIE ; :
+ON ' t=0 onapourtouthRuô(2xo);f(z)° ; r ""1‘Î:. t es n
+.'\j...v_-\4_'l._, . — à îl(h) . r ““è‘eet DN :°.'. ""h.Î. …. ç RR , Q."'u(; ',“-’
+. r. 0" L . . r } ‘ c, 4 % … c ; -L “ .'-
+“ .:‘$:.1' A ‘l. - ; f€ Ÿ “œtîon patti9u9h” 0(51 t) gufﬁ$ﬂﬂfﬂ°f‘ 8 L An “‘;> ._Z| 22 As ‘1- “ .J\€‘f: ,' n
+PE A - On supposer# spp cavdi }. PIU .
+; e T- - ! c51 P e * :
+"Î‘,‘." X ! . T a CF‘IT f Cmt ' “"\"_'. .- ;’ "’_;v.-' " à _.' ,‘.—'-:
+OR : uf v;—1]2‘)25.11hA c - à VN émi E 1ES w ….
+: ; ‘ nn du 28 - me L =4
+-;,‘/ ','r—‘—" , RD " à7 - vVe , ; ; ,è- .A'V,u_!'l'1 . '.’,‘Â "f
+PR _-Q_l » ; - ; . - « .-4*',.(-o‘_ '."‘\/J $.. _.. "..9.
+Ë ; ; A E PE
+L $ & “ ; ' se ,î AÎ * ("€:.""v.-:"' w
+* . ; P q REN S f,
+_ e 68e ec t OMs | PR €
+“ N u laree DACIES mT T 56 } E
+; 7 PS _-._‘-'.;_;'_u* \‘" 7 ; Ms
+PRN ,

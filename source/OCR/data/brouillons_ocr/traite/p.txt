@@ -1,0 +1,65 @@
+; èÿ"‘”"“î‘}:&"ä;‘&“y““‘ A '\— 1. “"""î.— '.-—'“' se TP0 E n3 -
+; R '.—,_Â_î A AN t 1 se . . 2150 187 =$0 = E E E >2 PE A
+; cH 54 EN DAAS PR E .. . 2* 2 Qe Ps v 8
+RE LIF ORECLIE VER RE à SS R 50e Ps _ E3 14 A EU IP E T
+‘ AIs Js e Ns à PL KVs RIN A ce OE S ’_.._._ TS MER
+: 4ﬁx/%Ï'”'””’” e e I 2 e A
+- d SFPU/b0 [0 'Æn VN IA En Gt G0 DG HE E U u S t.
+| ÉÊ(—".%&%%” "r'ê{3’ //.9ÛeÈs.uﬂ T E A C SS PI 14 S "’{-—. ,
+TRLS . PORE
+1V # ; . U .
+’ä"‘/M-‘—5 ; Fs
+st . uf
+k ; ILE DE , “ us
+24 __ Échantillonnage, distributi - RU RR
+.“’.{5;5 ‘ ; € distribution de Dirac et illustration Ÿ* -'«;( 22
+KX4 - y orsqu’on utilise } PI TT TT _ ; 2005 à
+':QZ,’ _ ; P’échantillonnage d_° e <‘:adre des d}$lnbutuons tempérées (voir [2, 11]), al Æ .’:.‘-
+0226 E Dix ge d’un signal s revient à multiplier ce si » 14D, alors fs
+e RE @. 11e e 1 Q plier ce signal par un peigne de SRE
+2724 MO Dérimimion 1.7 — (Distributi .." 4 e M a e3
+c ue N1,7—(D = - . m.
+5.{7,,. tée dp, peut être vu(e ;Zä::äær{1 de Dirac) La distribution de Dirac, no- 'v-S‘Â‘ g\Î}v‘:$
+:£Ê. . + par : orme linéaire continue de norme 1 définie 308 EU
+04 PE \ ; ‘ E IR,
+:|’Ï"'}- & 60 : R —R “ ; ‘ {"/J\""{î —‘ÎÈ
+F T}S 7 =om DM estVonsanire e 0 P S - (RS
+eh « "% =
+22 EU ; Par abus de lan uE , dn
+Aù Bs gage, cette distributi ; cu p e ,
+:'<.i ; une « fonction » qui vaut zéro pa.:02ïÏ:? eStoso“wem expliquée comme étant És ä% "8
+3 FINE à une « mâsse » de 1. , sauf en 0 où sa valeur infinie correspond ° }"_“s ":.“,‘.‘»f‘
+"1 : N pent g:r::r d:l cett'e distribution, on peut définir un outil important de traite* ” - 1-r&,ü;};
+E p\ gnal. - ; A ‘î." v Lhet
+L ; '1h*-'3“"‘"."£
+:""‘î‘ —0s 14 DÉPFINITION 1.8 _ (Pei de Dira ; ‘ ; ; Î“i":ï'{f?{i;‘ê
+34 | . eigne de Dirac) Le peigne de Dirac III est défini - CT dn at E
+yz4 | | par - - - æ;.%'»}}:
+“ ' où pour a € R, à, est la masse de Dirac translatée en a, £.c. : - C .“.°‘.;;‘,"Ç_ﬁäî
+, F 2% 54
+; e aRE:
+, ; 5 "I æ
+- D(R) — R RE aA
+; - . 8,: » RE N 48
+| ; $ — (Oa $) Æ gla) E3 *
+LI 7 Grâce au peigne de pirae, l’échantillonnage d’un signal s de fréquence 273 î}$AT"
+; ; 1/T, noté sp, est alors simplement sa multiplication avec le peigne de Dirac. ° ':;"l$ ç}'{"_“,‘;
+, - : - R LARS,
+; st = F stnT)Oa70), e y>
+,* - n—=—00 _ Q -J'£v.‘_j
+avec l’abus‘de notation à,(-) comme « fonction ». : ?‘f&,‘!X
+Cette formalisation donne une bonne vision de l'échantillonnage qui cor- ‘;'Âàk
+; respond au fait de prendre des points sur le graph qu signal, voir figure LA. - graelh ;
+; __ £°>
+q ! T ,
+$ i - ; 81 Vorsise du 2 avril aosn. v1nzt CVet- u enr Ë;{{\
+»
+P
+Ï
+e À
+ph 00 pl
+L _ R - ; ,$(A , “
+Ls c-— . L'A E "gy
+; f
+es . PS Ct As CT0s
+Pas bare AFN

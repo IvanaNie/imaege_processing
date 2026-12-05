@@ -1,0 +1,34 @@
+- r rs —— Définition }
+P ; A ps ET MATRIC onnory
+APPLICATIONS LINÉAIRE u°
+4 4 au cours du XXe siéoley il'a'cs povte n n Exemple 1.4
+“ x d'étudier un type d'objet mathématique douné .
+æ ps …X… nis plutôt les applications dé finies entre c«
+- e e idérs toites 1 p E = 2P
+vlications constitueraient cortainçinent f ‘ensemble benuc«
+e otures ds cspacos considéré m PR ce
+- “rvent la structure des «
+'éverons que les applications qui présorvent MS ture est endomorp
+fag e e es apictions q su compaii es es « , ;
+Ls \ es capaces vectorils ont 6Ué fixées en première ann Exemple 1.3
+N paces vectoriels sur K qui est soit l'ensemble des nombres réc [
+able des nombres complexes €
+& — 1.1 Applications linéaires /
+0. En effet, p \ } \
+Définition 1.1. On dit qu'une applicution f d'un espace vectoriel E vc \
+® edloriel F st linénire lorsque les deux conditions suisantes so
+u + v) — f(u) + f(v) Vu,v € E ; |
+= f(oru af(u) Vu € E,Va € K à
+e J(u) Vu € K
+& Notation 1.1.1. L'ensemble des applications lénéaires de B dans F est n
+Aonss, pour dire que J est une apphcation linéoir de E dan
+. put simplement f € L(E, F)
+Remarque [l\l{ .ﬁ:j]« C(B,F), on à : f(05) = Or. I suffit en effet
+— » =0 dans f(au) = af(u), ou alors de remarquer qu'on peut «
+us a relation (i) « f(0r) = 1(0r +0#) = F(0r)+ f(0e), «q’… |
+" ) =2f(0n) et donc f(0s) = 0;
+} ns es d'apitions ns vn pritrement por
+= Algébre linéire, Probabilité & Statistiques } E Rigbbrafinéaire, Probat qn E
+< 68
+“" ”
+ñ

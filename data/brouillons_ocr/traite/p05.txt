@@ -1,0 +1,31 @@
+2 YVHAPITRE P TN
+$ ÉCrannt 1. FORMULR pier ,
+p . 2P SDtbution de Dirac et ; ; Ç
+M * Lorsqu’ _ L € et illustration ** .
+v . - < Échantillonnage d’un si; es distributions“ | _-
+7 - - Pireë 8e d'un signal s revient à multîptﬁïp: rées (voir [2, 13)), alors
+T .I;', DËFII{ITXON 1.7 ; . . u° Ç R ; ;
+° ? — (Distributi ;
+- tée À, à ( - bution de Dira th
+PS par 70> peut être vue comme la forme linâireLa distribution de Dirac, no-
+- . : _ ; ; S ! continue de norme 1 définie ‘
+085 EME
+2% ; où D(R D ; 4. °
+| :' ' - Par abus de langage, cette distribution est souvent expliq é—_ e ‘
+t. - une j ; ; iquée comme étant
+| a_ ; - à un«e f:ïä:gï »» qàlel ïaut zéro partout, .sauiî en 0 où sa valeur infinie correspond
+; ï ," "I.“- me â äîl‘tÏir d:1 cette distribution, on peut définir un outil important de traîte*”
+J' ä ; " = , v ; ; , ; : .. ; ; ; ; .
+1 DériniTion 1.8 — (Peigne de Dirac) Le peigne de Dirac III est défini
+, par TL 231 t
+‘î L où pour a € R, d,'est la masse de Dirac translatée en a, Le. :
+; ° ° A i ‘ Dirac, l’éci 't'llonnà e d’un signäl & de fréquence
+l l ; Gra ce au po se e 'Dlmç, és iti licîtion avec le peigne de Dirac.
+}: « . - 1/T,noté sT: est alors smp{ement sa muitiplic avec le pelspe
+1 ; - sp(6) = Z s(aT)Onr(0) ;
+R ‘ q ; \ commie « fonction ». ; 1
+= c1 #R labus C n0tat{qn%äl?nä°une bonne vision de 1‘échannllo“Ï‘a[®igîl?rl:‘.l Î0;
+c Ï n ional, voir Âg .
+; … Cetr fOmÏalÀsatlroendre des points suT Je graph du signal, vo PE
+| - respond au fait de p . = T C
+L 1= ——c @ sr 2026 TENEE casmz CN

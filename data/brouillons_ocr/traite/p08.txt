@@ -1,0 +1,21 @@
+e . » - « " ; ; " DU v, !
+$ CHAPITRE 1. FORMULE DE SHANNON-NYQUIST ET ; ; PR
+= |I- ÉCHANTILLONNAGE. : 0
+. m q - RE r A ; -— ——‘ ; . - ': \ ‘“'—"?‘:"Ï A
+A 1 ; ; Tout d'abord, on à que lxm…… s(e) = 0. En effet, soit a >0, ona:. . ° v ‘:13',‘l
+.. . " pae ." * ‘ _:1_\:'::—\_"
+| ; y s(a)=s(0)+ J. s‘(dt, ; ; * fVeurPRE
+Rl . . - et puisque s” € L!, la limite existe et est finie. Cette limite est alors Ô puis quesest - : e n _“:_‘_'l${';‘,;‘—.*—‘
+
+d intégrable. Ensuite, on a- t ; L ° P NE E ‘l},‘hî.'*ï_‘£}
+20 J e Pxs (t)dt = lim e Mrvts ()at, L L e À ::::…:“'Ï
+‘\. > ; 0R let-oo J_n 2L P ; :,_ -.-.,‘a;:lâ‘;
+e “ Une simple intégration Par partie donne . . T- s-+ 1 -J-E7 —{Â:':3'
+D6s à 1S . f eTMYES" (H)dt = [e-Fxvage) 1Fs 4 f (@imnje Pats(oae n N e R 20 i'ff;‘.*ä‘-
+SE N suffit alors de faire tendre à vers +oo pour obtenir le résultat, ; @.. S e 3‘—‘—ñ:"%‘:=‘/äf
+00 BEXÉFOICEN SO DEN MR T T TEI X CLSP
+1. p r e m SaST E
+—5: 2 Montrer que la transformée de Fourier d’une gaussienne est une gaus- ‘ . S '—âä;;«:ë
+48 sienne : ; u . T A m RE
+=3 }. On pourra partir de l’équation différentielle qué satisfait fret d’en fairela , - - . . .. R C TPE
+." . . lransformée de Four_îer. On rappellera que ( ; / ; c 10 RediE sS

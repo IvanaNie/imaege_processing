@@ -1,0 +1,44 @@
+— | \ ‘ , . , : - —I
+ea RE =T
+—f}, » 20 5
+24 LR > p - =
+= CHAPITRE 1. FORMULE DE SHANNON-NYQUIST ET ‘:_‘.—
+— ÉCHANTILLONNAGE __" Z
+I. Tout d'abcrd, on & que lls #(a) == O- En offet, soit a > O, on & :. ! * }5
+sc . ' s. ; . Ps
+= ROL OE J #'(Dèt, . “E=
+= .. . ° . ‘ —
+C f - - - etpuisque @ € L',la limite eviste et est Anie, Cette limite est atore À puis quescst ” u
+"4 intégrable. Ensuite, on à L * ‘ ; r
+= : + * rrrs
+= .. —Dert, - —tart r . -
+: ; , ; fyrPrrérou — m [ Ce-vrretoe =—ä
+= Un simple intégration par partie donne © - - P p
+= À [ CC asaerte (Dût m [= ETE + J S aixy)e -Hs t . —
+- - « — ' , e
+- D suffit alora de faire tendro à vers +c pour obterür le résultat. " ; -
+= - ‘ - N UE t .- . . , —
+T : - - ——
+: . CESERNEE S E e S —
+‘ ! Montrer que la transformée de Fourier d'une gaussienne est une gaus- .
+! sienne : c, * A 4 I" - p
+; ; ÿ(/x:He-‘"’)=(v.—-i—'e'f" ) .. F
+‘ ‘ ' \ - èl ' . -
+" On pourra partir de l'équation différenticlle que satisfait f, et d'en fairela —- _3
+| transforinée de Fourier. On rappellera que A 7
+599 ! p
+- 5 . *. -
+' ; B « !èl: -E
+, E ETE É21 0 PS SE E SE ‘
+à Résoudre par transformée de Fourier l’écuation de la chaleur suivante * . < " " , -
+t : . - r .."
+t" ds à" ‘ -
+‘ où - 240 ' sX -
+; — pour tout z € R et ! € R, 6(x, #) est la température av temps ! av ° .
+. point z d’une barre unidimensionnelle ëe conductance € R; 1 ="
+; — & 6= 0, on & pour fout x € R, &z,0) = /(=) svec f EL'(R)et … ; ; “
+21 : FELUR), ‘ . 0 œ !
+“ On supposera l'application partielle ( — 0(z, !) Sssamment régulière et ; !
+1 —— X ,
+. 17 - Ve <ion du 2 avril 2025, 11121 CEST. Mn ;
+15 F =-c 21e es se c 210 112 s201 48 5 N (

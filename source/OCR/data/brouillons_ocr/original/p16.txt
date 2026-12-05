@@ -1,0 +1,50 @@
+æ
+Ï
+| Q
+' -NYQUIST ET
+KHULE DE SHANNON. v
+CHAPITRE 1. FORMUL
+ÉCHANTILLONNAGE =
+e -—
+1.2 SÉRIES DE FOURIER DEs S LOC
+] n'eaut , 2( m énergie finie ( Ë
+Un signal périodique n’est ni stabl_e ( ( » > e
+j llons considérer leurs séries de L'ourer. Celles-ci ;
+Pour ce type de signal, nous à ons c às = - ue . l
+Ÿ “ peuvent être vues comme des transformées de Fourier particu 1Ê)res .11 s Î
+, ; éti sriodi ; à suite
+en effet de transformées de Fourier de fonctions perîlodlques ans ;
+Line désigne l’espace des signaux localement Stable, 7.e. : Æ
+Ë ]
+Line & (s: VA Compact € R, 1,«s € L1].
+121 Déﬁn‘1tîons, coefficients de Fourier
+On rappelle le cadre fonctionnel considéré.
+Dérivimon 1.4 — (S 0 ; ' ;
+Tpériodique 1SVl périedique) sot D 0Un Signal s est dit
+> Vénsc e (
+Un signal 5 T.165 0 = s®.
+8 peno<hque est dit
+\Lde plus localement stable si < É ZI ‘
+Et dans le cas des fonctio ; ace
+définie suy \N ensemble disc, E gérloditus, la tra ;
+Tet, c’est la sui Nsformée de F =
+, Mte des coeffici OuUrier est
+DÉFinimioN 1= (Transf Slents de F°…“Îer—
+de Fourier (6,,) d'un ai Ormée de F°"l'ie1— q X
+par la formule 1< Bnal localement Maur. , E *
+8s T_périodi ansfox—mée
+; s, &2 l q7 Ue, est définie
+Ê ; n Î_ J.O s(t)e\2‘"ä“dt_
+tant donné n € Z, 8, est “Ppelé n-ième coeffcient à e
+« © Foum
+Les mel_ﬂmants de Fourier Permettent d'écrix ‘ Urier du Signa] =
+localement Intégrable comme Une série : © les functions e
+l°d'qlles
+œ
+Vt€[o, 2205 z 3,02inta
+=— ë B
+La con_vergenc«_æ de ces sé_rl_as d‘e Fourier est un Sujet à part entière et e
+n’établirons Uniquement ici qu’un résultat de convergence Presque Partout
+résultat analogue à la formule d'inversion dans le cas de la transformée de
+Fourier dans L" (voir théorème 1.1).
+19 tsioin du 2 Avril "()25, LI h2r (‘EST. M. Cn fx

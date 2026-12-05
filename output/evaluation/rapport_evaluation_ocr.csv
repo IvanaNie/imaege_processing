@@ -1,0 +1,10 @@
+﻿page,nb_cars_gt,nb_cars_original,nb_cars_traite,nb_mots_gt,nb_mots_original,nb_mots_traite,cer_original_%,wer_original_%,precision_car_original_%,cer_traite_%,wer_traite_%,precision_car_traite_%,gain_cer_points,gain_wer_points
+p01,831,,,116,,,,,,,,,,
+p02,1408,,,271,,,,,,,,,,
+p03,1798,,,301,,,,,,,,,,
+p04,1785,,,299,,,,,,,,,,
+p05,1012,,,171,,,,,,,,,,
+p06,1395,,,269,,,,,,,,,,
+p07,1785,,,299,,,,,,,,,,
+p08,1785,,,299,,,,,,,,,,
+p09,1585,,,268,,,,,,,,,,

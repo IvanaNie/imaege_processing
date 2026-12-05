@@ -1,0 +1,29 @@
+
+CHAPITRE 1. FORMULE DE SHANNON-NYQUIST ET ÉCHANTILLONNAGE
+1.2 SÉRIES DE FOURIER DES SIGNAUX L^1_loc
+
+Un signal périodique n'est ni stable (L^1(R)), ni d'énergie finie (L^2(R)). Pour ce type de signal, nous allons considérer leurs séries de Fourier. Celles-ci peuvent être vues comme des transformées de Fourier particulières : il s'agit en effet de transformées de Fourier de fonctions périodiques. Dans la suite, L^1_loc désigne l'espace des signaux localement stable, i.e. :
+L^1_loc =^{def} {s ; forall A compact subseteq R, 1_A * s in L^1}.
+
+1.2.1 Définitions, coefficients de Fourier
+On rappelle le cadre fonctionnel considéré.
+
+DÉFINITION 1.4 — (Signal périodique) Soit T > 0. Un signal s est dit T-périodique si :
+forall t in R, s(t + T) = s(t).
+Un signal s T-périodique est dit de plus localement stable si s in L^1_loc.
+
+Et dans le cas des fonctions périodiques, la transformée de Fourier est définie sur un ensemble discret, c'est la suite des coefficients de Fourier.
+
+DÉFINITION 1.5 — (Transformée de Fourier dans L^1_loc) La transformée de Fourier (hat(s)_n)_{n in Z} d'un signal localement stable s, T-périodique, est définie par la formule :
+hat(s)_n =^{def} 1/T int_0^T s(t) e^{-2i pi n t / T} dt.
+Étant donné n in Z, hat(s)_n est appelé n-ième coefficient de Fourier du signal s.
+
+Les coefficients de Fourier permettent d'écrire les fonctions périodiques localement intégrable comme une série :
+forall t in [0, T], s(t) = sum_{n = -oo}^{+oo} hat(s)_n e^{2i pi n t / T}.
+
+La convergence de ces séries de Fourier est un sujet à part entière et nous n'établirons uniquement ici qu'un résultat de convergence presque partout, résultat analogue à la formule d'inversion dans le cas de la transformée de Fourier dans L^1 (voir théorème 1.1).
+
+19   Version du 2 avril 2025, 11 h 21 CEST
+```[cite: 5]
+
+

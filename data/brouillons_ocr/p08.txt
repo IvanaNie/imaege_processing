@@ -1,0 +1,21 @@
+CHAPITRE 1. FORMULE DE SHANNON- NYQUIST ET
+ÉCHANT. ILLONNAGE VEDun
+7001 e ?
+Tout d’abord, on a que limj|—» $(à) = 0. En effet, soita >0,ona: sd
+s(a) = s(0) + l S°(t)dé, -
+0
+= et puisque s’ € Z*, la limite existe et est finie. Cette limite est alors O puis que s est ; vs
+intéorable. Ensuite, on à P
+] OS m f ex 20s (é)dé, -
+R Krea u ;
+Une simple intégration par partie donne 226
+—a ; +—a … _]ﬂ
+f e_2‘”1"s’(t)dt= [e_2"””'s(t)]Îz+ Ï (2i7W)e—2'â”ï‘ Ê/ﬁïa
+—a —e ' ;
+1l suffit alors de faire tendre @ vers —0 pour obtenir le résultat. séé %
+—- 0008 282
+Montrer que la transfor mée de Fourier d’une gau P e ce
+aleur suivante
+=
+elle de conductance x € R :
+{) suffisai ,_çnÿ.régulière et

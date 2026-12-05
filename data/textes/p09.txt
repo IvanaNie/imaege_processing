@@ -1,0 +1,28 @@
+### Image 4 (`image (3).jpg` — orientée à 90° sens horaire)
+
+```text
+CHAPITRE 1. FORMULE DE SHANNON-NYQUIST ET ÉCHANTILLONNAGE
+Échantillonnage, distribution de Dirac et illustration **
+
+Lorsqu'on utilise le cadre des distributions tempérées (voir [2, 13]), alors l'échantillonnage d'un signal s revient à multiplier ce signal par un peigne de Dirac.
+
+DÉFINITION 1.7 — (Distribution de Dirac) La distribution de Dirac, notée delta_0, peut être vue comme la forme linéaire continue de norme 1 définie par :
+delta_0 : D(R) -> R
+          phi  |-> <delta_0, phi> =^{def} phi(0)
+où D(R) est l'ensemble des fonctions C^{oo} à support compact.
+
+Par abus de langage, cette distribution est souvent expliquée comme étant une « fonction » qui vaut zéro partout, sauf en 0 où sa valeur infinie correspond à une « masse » de 1.
+À partir de cette distribution, on peut définir un outil important de traitement du signal.
+
+DÉFINITION 1.8 — (Peigne de Dirac) Le peigne de Dirac III est défini par
+III_T =^{def} sum_{k = -oo}^{+oo} delta_{kT}
+où pour a in R, delta_a est la masse de Dirac translatée en a, i.e. :
+delta_a : D(R) -> R
+          phi  |-> <delta_a, phi> =^{def} phi(a).
+
+Grâce au peigne de Dirac, l'échantillonnage d'un signal s de fréquence 1/T, noté s_T, est alors simplement sa multiplication avec le peigne de Dirac,
+s_T(t) = sum_{n = -oo}^{+oo} s(nT) delta_{nT}(t),
+avec l'abus de notation delta_a(·) comme « fonction ».
+Cette formalisation donne une bonne vision de l'échantillonnage qui correspond au fait de prendre des points sur le graph du signal, voir figure 1.4.
+
+31   Version du 2 avril 2025, 11 h 21 CEST

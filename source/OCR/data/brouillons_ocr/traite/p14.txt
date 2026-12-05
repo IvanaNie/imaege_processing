@@ -1,0 +1,40 @@
+_:f—f‘-'}“,i_"…f ‘ . ._‘? . -'7 S >.. -; . 000" e . u_-—-' ù '. _ .' ° '.\ , ‘ ° ..;. .._: - : ‘
+î‘?"”Ëﬁ:. 'J°‘l * 7 e .-"‘...". .‘, ‘.-..'4 . - ‘ > ‘ t € . "- . n
+,‘î:,'l""“ , . '. » _ .‘ '. , . , ". ‘ 2.0 , t -
+’_',‘ * , - Qe et » .. . .. - ; .
+ÿ' . CHAPITRE ; FORMÜLE D \ ,j ‘ P |
+; ECHANTÏLLONNAG‘E %SHANNON-WQUIST ET p ‘ ‘ [
+. ; ‘ .
+. e hz_mt1Flonnagç, Ë.‘;St'_"lbutloq de Dirac et illusträtion ** J … j
+, l’éd£äîääy $Ï ut1hds,e le çadräî des distributions tempérées (voir [2, 13]), alors -* - : !
+120 J age d’un sign $ revient à multiplier ce signal par un pei '
+Os DÉFINITION 1A—7 — (D18trlbutlon de Dirac) La distribution de Dirac, no- - -
+
+- tée do, peut être vue comme la forme linéaire continue de norme 1 définie ‘ ; S …
+1E R 9WSRTTIT T |F
+‘ ; / où &(R) est l’ensemble des fonctions @* à support compact. P .- )
+
+' - 5 La L .
+} S 11 - Par abus de langage, cette distribution ést souvent expliquée comme étant " . e Q0
+à ; *, Une « fopction » qui vaut zéro partout, sauf en O où sa valeur infinie correspond . 10 ; .
+.- , ævne «mässe»del. . —. ° .° TLs ; 20 ° °
+a- \ _ A partir de cette distribution, on peut définir un outil important de traite: ” …. 1 ;
+1 à ment du signal. . — . PE 1#T" ! , - f
+; [ DÉFINITION 1.8 — (Peigne de Dirac) Le peigne de Dirac II est défini . 4 1 A S :
+, : 111T)__= > âr. . TU A |
+| 4 . ; , ; k=—co e , ‘ A 201114 ; .-
+; ° où pour a € R, d;-est la masse de Dirac translatée en a, i.c. HRS " - PS
+117175 9@) —R L 10875 N
+- - ; ' : es . 104 ° ! 0" : q
+. Grâce au peigne de Dirac, l’échantillonnage d’un signäl 5 de fré_qu.ence 11 20102 C4
+‘ ° - . 1/T, noté s7, est alors simplément sa multiplication avec le peigne de Dirac, *. - f © c<F
+
+- . — 14e c m= 8 R _—‘.| "! < ,—"'4,. ; ‘. $" ” ‘
+
+; ° : - c° - Ÿ ',,. ; , , ? 5 LS D : ° ; C .'-. ' -;. ”‘. - ‘ -'.ç
+- - avec l’abus de notation d,(-) comme « fonctiond;= " 11 # Ls RI E : e
+‘ 8 .  Cette formalisation donne une bonne vision de l‘échantillonpage quicor- * " ce 07 4F
+
+.° ! -  respond au fait de prendre des Ppoints sur le graph du signal, voir ﬁglJ{re 14 ; | f _ 272 U _ h_,:
+P OIBL 10002 Vorsiomdu 2 vvrûl 2026 I1h21 CEST, .- M Cinaee T CR
+. : - ‘ , ‘ - “ » c. . ; \."' ! ; ° |'.À [0 e ; ‘ e $

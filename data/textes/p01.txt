@@ -1,0 +1,26 @@
+TABLE DES MATIÈRES
+6.2 Distributions continues usuelles
+6.2.1 Loi uniforme sur [a, b]
+6.2.2 La loi de Laplace-Gauss ou loi normale
+6.3 Exercices
+
+III Statistiques
+7 Statistique descriptive et échantillonnage
+7.1 Le problème de l'échantillonnage
+7.1.1 Distribution d'échantillonnage asymptotique à la moyenne
+7.1.2 Distribution d'échantillonnage asymptotique de la fréquence
+7.2 Estimation par intervalle de confiance
+7.2.1 Définition et méthode
+7.2.2 Exemple : intervalle pour la moyenne d'une loi normale d'écart type connu
+7.3 Régression linéaire
+7.3.1 Modélisation statistique
+7.3.2 Estimation des paramètres
+7.4 Exercices
+
+8 Tests d'hypothèse
+8.1 Probabilités d'erreur et hypothèses
+8.2 Vocabulaire pour un test statistique
+8.3 Tests du χ²
+8.3.1 Test d'indépendance
+8.3.2 Test d'adéquation d'une loi à une loi donnée
+8.4 Exercice

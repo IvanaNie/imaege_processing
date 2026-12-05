@@ -1,0 +1,42 @@
+}L e opE DE SHANNON-NYQUIST ET
+- CHAPITRE 1. F£jIÎgIE' :
+J ÉCHANTILLON FOURIER DES SIGNAUX ZL, |
+, _ _ * p deni stable (L‘(R)), ni d'énergie finie (7 271
+, ; jodique n’est nl SL&". e ontn à Bc finie (L?(R)).
+° P u? éÏa ÎÎÏâ5 î£?1aî,qnods'auçlïs Cpn‘Sld'érer_leurs Séries de Fourier …Celles-ci - - '
+. eoùvént' éïrévueè°comme des t_mçsf0:me€S_d_e F Ourler particulières : i] S'agit °" -
+L 5n effet de transformées de Fourier de fonctions périodiques. Dans la Suite, -
+2S Li, désigne l’espace des signaux localement stable, Le.: . .(
+‘ oe . ; . - ; A ; - “ ; 2 ;
+
+« Li,, &.{s; VA compact — R, Ly-s€LYY , -
+
+“ , 1.2.1 -Définitions, coefficients de Fourier - - T '
+
+“ On rappelle le cadre foriètioﬁhgl considéré, .1 —. ; ' -
+DÉFINITION 1.4 — (Signal périodique) - Soit 7 > 0. Un signal s est dit 100
+T-périodique si: - " ce PN -
+
+; L p C VÉERSé+T)= s." 4 :
+
+. .- Unsignal s T-périodique est dit de plus loc_ale'mènt,stàble sis€LE, ; ;
+
+' . ° 4- ; .> — ‘ | e . -
+Et dans le cas'des fonctions'périodiques, la transformée de Fourier est .
+c définie sur un ensemble discret, c’est la suite des co_eﬁîcientç_ de Fourier. 1-
+. ; , - . .. - .._‘ ._ _‘ - ° ‘ ,_’ ; /
+DéFIniTioN 1.5 — (Transformée de Fourier dans L! ) La transformée . '
+
+, ; loc ; ;
+
+. de FiouË'ler (êln)n€z d’un signal localement stable s, T-périodique, est définie (
+; - parla formule : e 102 . ‘
+e | - Étant donné n€Z,5, est appelé n-ième coefficient de Fourier du signal s. ; '
+PS Les coefficients de Fourier permettent d’écrire les fonctions Pê‘.‘°…(,hques - '
+U lQ_cêl-ement Intégrable comme une Série: .… . C E 0
+E VÉÉTOT] s0 = 51 ayettE TS
+- L,a conÿergenœ de ces séries de Fourier est un sujet à part entière eâ}ÎÊËÊ e —E
+\ n'établirons uniqùement ièï qu’un résültat. de convergence p!‘_çSQUf6 Îmée de , (‘.
+E X‘Fésul.ta_t analogue à la formule d'inversion dans le'cas de la transio 12000050 Re
+< 2 — Ourer dans.l}-_(ÿoir théorème 1.4). ©1 7100 _ ‘ 11 C $A
+. 19 ue 20 Version du Z'avril 2025. 11 h21 CESTS 12 2S 111 C 474

@@ -1,0 +1,42 @@
+7 7 DE SHANNON-NYQUIST BT
+; _ … popMULE ?
+CHAPITRE L - 4GE 7775220000
+8 ZCHANTILLON! FoURIER DES SIGNAUX LL
+“nal périodique n’est ni stable (L"(R)), ni d’énergie finie (L?(R),
+. °" Cî tŸËÎÊ' îîï°â…fîme des transformées de Fourier particulières : i] s’agit
+; vent € ; p ce
+51Î2Ëêt de transformées de Fourier de fonctions périodiques. Dans la Suite,
+L},, désigne l’espace des signaux localement Stable, 7.e. :
+(
+; Bs 19 V=(compact R L se
+1.2.1 Définitions, coefficients de Fourier
+
+On rappelle le cadre fonctionnel considéré.
+
+A ° A ° . = - B
+DérINITIoN 1.4 — (Signal périodique) Soit 7 > 0. Un signal s est dit
+T-périodique si : ‘
+
+VtER,s@+T)= s(f).
+Un signal s T-périodique est dit de plus localement stable si s € E ‘
+\
+Et dans le cas des fonctions périodiques, la transformée de Fourier est
+définie sur un ensemble discret, c’est la suite des coefficients de Fourier.
+\
+DérinimioN 1.5 — Transformée de Fourier dans Z! ) La transformée
+loc 7 e è
+de Fourier ($n)nez d’un signal localement s/able s, T-périodique, est définie
+par la formule :
+, # 5 | «Oe-Prkat ;
+T Jo
+Etant donné n € Z, $, est appelé n-ième coefficient de Fourier du signal s.
+Les coefficients de Fourier permettent d’écrire les fonctions périodiques
+_localement Intégrable comme une série :
+| ps 2ixty
+Vc [O 7 807
+n=—c0.
+e ; ière et nous
+LË lonvergence de ces séries de Fourier est un sujet à part entuï‘a Stout
+n établivons tniquement ici qu’un résultat de convergence pË?säsformée se
+rFesul.tat analogue à la formule d’inversion dans le cas de là tra
+Purier dans L* (voir théorème 1.1).

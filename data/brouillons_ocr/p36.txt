@@ -1,0 +1,41 @@
+des endomorphismmes
+qué 3.3. Pour ch Ÿ
+cherche: .
+u que det(A fart résoudre le s1
+l'une au moins ès* Hgnes d XT) = 0 ( du fair que À est 1
+les autres lignes. 1,…_””;‘{' té‘matrtce " CA"E XTN ER ÉN valeur
+he T A1) est combinatson
+ormogène dans lequel une 4;(":"1‘:""l'l e rrs d
+re: 0 ;
+s et donc elle peut être n C" | conbinaison linéaire
+ition 3.2. Soit AEM
+” : n(K) €
+; ‘ - ) et Sp(A) = (, Ms »} Alors
+r(A) = À + M2 + <0 4dn ;
+B. det(A) = MX2.<An-
+roposition ci-de ;
+» r Ï;î Êst très utile dans la pratique- On s’en
+7_ égale à la trace ;—: l‘;ﬂ:ﬂ lÏ _sammc des valeurs propres
+û 4 atrice.
+‘ risation des endomorphismes diagon alisables
+3.3. Soit À € K. On note
+‘
+Ex= {æe \ fta) =}
+ous-espace vectoriel de E appelé sous-espace propre de f 'as-
+34 1. Si À n'est pas valeur propré» B,= :’0,;}
+maleur propre alors * B= {UœlCuﬁ propres associés à \}U Â0;;}
+Ÿ rie sur la digona}isaüoù des endomorphismes se fonde sur les deux \
+it 1 jivants : ;
+‘.' e 33- Soit M» >\g,...,)\p des scalaires deux à deux _.luhàuï_s.
+; = tn faraitle L B1 Bai555 B}
+- 003 sont des bases de EÀUEÀ“,._,EÀ_. la famille B,.B2,-1+> 7P
+ns E (non néœ$saiœment genérutwæ). $
+H 4 toujours en sonnime direcLe m
+$ ropres son ) z
+n ‘æ5°“5"59“3& L p Jisse pas" p tout entier < est-à-dire
+aire que Jeur somme ne remP \
+F it E
+E,_æEh@"'ŒE"'* û ——
+e noromo t sppors 1
+A 5 h*-5uiœ & Buﬂl“°“°ﬂ
+207 J ;

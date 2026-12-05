@@ -1,0 +1,40 @@
+Réduction des endomorphismes
+L'intérêt des vocteurs propres rés
+Théorème $-1. Soit f un endomor, Hagsame auivant
+y est diagonalisable sù et seulem. ñ |
+vecteurs propres. e une base de E formé {
+Preuve.
+=) Supposons que f est diagonalisai, ‘
+de E formée de vecteurs propres Ne c\ diffons qu'il existe une base
+f est diagonalisable entraîne qu’il c» 48
+ï e qu’il existe unc d {e} B où la-matrice
+M(l) est diagonale, c’est-à-dire
+e
+u 0.
+M( j) 10e ;
+b Eo
+0 B,
+En regardant les colonnes de la matrice, on voifique f(e1) = anei, f(e2) =
+amez, «««» J(en) = annen- Ainsi, puisque c, / Ü (du fait que { }‘ une
+base de Æ), on déduit que les c; sont des vecf@urs propres correspondants
+aux valeurs propres ai-
+©) Supposons qu'il existe une base de Z (üpmée de vecteurs propres et
+montrons que f est diagonalisable.
+| si {e….,, à ..c,,} est une base de vecteurai@fopres de / correspondants
+aux valeurs propres À1, A2,- - An, ON à fle]= Mer, f(e2) = Aze2, -
+f(en) = \nen- Ainsi,
+d 0 -MR
+0X 2R
+| - ;
+J « i 0
+Ï 0 0M f
+NB. Remiarquer que sur la diagonale pPéféfBaie dé M(f) , appa-
+raissent les valeurs propres de l’endomorphisme. =
+3.3 Recherche des valeurs propres. Polynôme caracté- |
+ristique
+iste vecteur t'€ E, l |
+Soit A une valeur propre de /. !l ex "Ë“° 'è““‘”"" “ = äÎ?î|ËÊ |
+que f(x) = Xr. c'est-à-dire C M — S _\”r_ \
+—> rr TIR | Pirorouar.- pinorsouvuniae |
+- “ Ï L
+3 J

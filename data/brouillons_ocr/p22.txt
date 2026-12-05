@@ -1,0 +1,38 @@
+puatoction ds endormespien — ï
+“ 1
+bs ainsi E = >
+n mE:"”"""'”"z(:)'”'m" 1=<e
+- R 0 0
+‘ “ -2 0 ct une ;
+D'où À est semblable à la matrice A (g 08e3 ct un
+- 5 5 A —P" AF
+L 0 1 |. On vérifie que A" = P"Ap
+« … depassage est P (: Pép 5
+P ‘
+Exemple 3.5. ë;
+E #= ( 0— 1
+- 1 0 —1
+« On a : P4(A) = —M(2? + 34 +3) donc :
+, 3+iV3 —3 — iV3
+- n 73+iV3 —3—:
+S 30 - (0} 5etA)- {°ŸŸ}
+LS
+- Ainsi À n’est pas diagonalisable dans R, car le polynôme caractéristique
+- \ ä::wü, mais elle est diagonalisable dans C, car elle à trois valeurs pro
+v distinctes. C'est-à-dire que A cst semblable à une matrice diagonale
+| lere, mais pas à une matrice diagonale réclle
+T Exemple 3.6. ;
+=4 0 —2
+‘ A=|010
+b q ; cp 43
+£ On a: PA(A) = —(A—1(A+2). Donc À cst diagonalisable si ct
+7 hs 20n seulemer
+_. ‘dimB, =2. la détermination de Es conduit au système
+* { TT —273, =0
+2 ä Su+r2—2x, =0,
+X
+On =
+F °°‘“‘°l-l ? "?”—' si B, =< € >'P”WMdimEl= I
+C'où À n'est pas diaoonnts ;
+; .‘;'w—vbul;uuurn:v‘
+.
